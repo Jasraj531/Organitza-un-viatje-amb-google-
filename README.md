@@ -173,20 +173,28 @@ El full de càlcul està compartit amb el professorat amb el permís de visualit
 
 ### 4. Creació del calendari
 
-Nom del calendari: `CALENDARI_NOM_COGNOMS`
+Nom del calendari: `CALENDARI_JASRAJ_SINGH`
 
-Data d'inici: DD/MM/AAAA  
-Data de finalització: DD/MM/AAAA
+Data d'inici: 09/05/2027  
+Data de finalització: 22/05/2027
 
-| Dia | Esdeveniment | Lloc | Descripció |
-|---|---|---|---|
-| 1 | Arribada i visita turística | Roma | Vol des de Barcelona, hotel i passeig pel centre. |
-| 2 | Visita al Colosseu | Roma | Colosseu i Fòrum Romà amb entrada reservada. |
-| 3 | Visita al Vaticà | Roma | Basílica de Sant Pere i museus. |
-| 4 | Trasllat i visita turística | Florència | Tren des de Roma i centre històric. |
-| 5 | Visita a museus i monuments | Florència | Visita cultural per la ciutat. |
-| 6 | Trasllat i visita als canals | Venècia | Tren des de Florència i passeig pels canals. |
-| 7 | Tornada a Barcelona | Venècia | Última visita i vol de tornada. |
+| Dia | Data | Esdeveniment | Lloc | Descripció |
+|---|---|---|---|---|
+| 1 | 09/05 | Arribada i visita turística | Roma | Vol des de Barcelona, hotel i passeig pel centre. |
+| 2 | 10/05 | Visita al Colosseu | Roma | Colosseu i Fòrum Romà amb entrada reservada. |
+| 3 | 11/05 | Visita al Vaticà | Roma | Basílica de Sant Pere i museus. |
+| 4 | 12/05 | Trastevere i Panteó | Roma | Passeig pel barri de Trastevere i visita al Panteó. |
+| 5 | 13/05 | Fontana di Trevi | Roma | Fontana di Trevi i Plaça d'Espanya. |
+| 6 | 14/05 | Excursió a Tívoli | Roma | Villa d'Este i Villa Adriana. |
+| 7 | 15/05 | Trasllat i visita turística | Florència | Trasllat des de Roma i centre històric. |
+| 8 | 16/05 | Galeria dels Uffizi | Florència | Visita al museu amb entrada reservada. |
+| 9 | 17/05 | Duomo i Ponte Vecchio | Florència | Catedral i passeig pel Ponte Vecchio. |
+| 10 | 18/05 | Excursió a Pisa | Florència | Torre de Pisa i centre històric. |
+| 11 | 19/05 | Trasllat i visita als canals | Venècia | Trasllat des de Florència i passeig pels canals. |
+| 12 | 20/05 | Plaça de Sant Marc | Venècia | Basílica i Palau Ducal. |
+| 13 | 21/05 | Illes de Murano i Burano | Venècia | Excursió en vaporetto. |
+| 14 | 22/05 | Tornada a Barcelona | Venècia | Última visita i vol de tornada. |
+
 
 ### 5. Prestacions de Google Calendar
 
