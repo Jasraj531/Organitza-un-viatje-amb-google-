@@ -129,7 +129,7 @@ El viatge dura set dies i inclou les ciutats de Roma, Florència i Venècia, amb
 | 6 | Venècia | Trasllat en tren des de Florència i visita als canals. |
 | 7 | Venècia | Última visita i tornada a Barcelona. |
 
-**Enllaç de Google Maps:** [Obrir la ruta](POSA-AQUI-EL-LINK)
+**Enllaç de Google Maps:** [Obrir la ruta](https://maps.app.goo.gl/ozQDQif4zX4ms2tU6)
 
 ### 2. Pressupost amb Google Sheets
 
@@ -169,7 +169,7 @@ En aquest cas, comprova si les despeses són inferiors o iguals a 1.500 €.
 
 El full de càlcul està compartit amb el professorat amb el permís de visualització.
 
-**Enllaç de Google Sheets:** [Obrir el full de càlcul](POSA-AQUI-EL-LINK)
+**Enllaç de Google Sheets:** [Obrir el full de càlcul](https://docs.google.com/spreadsheets/d/1EruFahmeHB2nXDsFESwmaOJcPu1oVchlv6N9TM1T0z8/edit?usp=sharing)
 
 ### 4. Creació del calendari
 
