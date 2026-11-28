@@ -178,22 +178,24 @@ Nom del calendari: `CALENDARI_JASRAJ_SINGH`
 Data d'inici: 09/05/2027  
 Data de finalització: 22/05/2027
 
-| Dia | Data | Esdeveniment | Lloc | Descripció |
-|---|---|---|---|---|
-| 1 | 09/05 | Arribada i visita turística | Roma | Vol des de Barcelona, hotel i passeig pel centre. |
-| 2 | 10/05 | Visita al Colosseu | Roma | Colosseu i Fòrum Romà amb entrada reservada. |
-| 3 | 11/05 | Visita al Vaticà | Roma | Basílica de Sant Pere i museus. |
-| 4 | 12/05 | Trastevere i Panteó | Roma | Passeig pel barri de Trastevere i visita al Panteó. |
-| 5 | 13/05 | Fontana di Trevi | Roma | Fontana di Trevi i Plaça d'Espanya. |
-| 6 | 14/05 | Excursió a Tívoli | Roma | Villa d'Este i Villa Adriana. |
-| 7 | 15/05 | Trasllat i visita turística | Florència | Trasllat des de Roma i centre històric. |
-| 8 | 16/05 | Galeria dels Uffizi | Florència | Visita al museu amb entrada reservada. |
-| 9 | 17/05 | Duomo i Ponte Vecchio | Florència | Catedral i passeig pel Ponte Vecchio. |
-| 10 | 18/05 | Excursió a Pisa | Florència | Torre de Pisa i centre històric. |
-| 11 | 19/05 | Trasllat i visita als canals | Venècia | Trasllat des de Florència i passeig pels canals. |
-| 12 | 20/05 | Plaça de Sant Marc | Venècia | Basílica i Palau Ducal. |
-| 13 | 21/05 | Illes de Murano i Burano | Venècia | Excursió en vaporetto. |
-| 14 | 22/05 | Tornada a Barcelona | Venècia | Última visita i vol de tornada. |
+El viatge dura catorze dies (del 9 al 22 de maig del 2027) i inclou les ciutats de Roma, Florència i Venècia, amb anada i tornada a Barcelona.
+
+| Dia | Ciutat | Activitats |
+|---|---|---|
+| 1 | Roma | Arribada des de Barcelona i visita al centre històric. |
+| 2 | Roma | Visita al Colosseu i al Fòrum Romà. |
+| 3 | Roma | Visita al Vaticà. |
+| 4 | Roma | Trastevere i Panteó. |
+| 5 | Roma | Fontana di Trevi i Plaça d'Espanya. |
+| 6 | Roma | Excursió a Tívoli. |
+| 7 | Florència | Trasllat des de Roma i visita al centre històric. |
+| 8 | Florència | Galeria dels Uffizi. |
+| 9 | Florència | Duomo i Ponte Vecchio. |
+| 10 | Florència | Excursió a Pisa. |
+| 11 | Venècia | Trasllat des de Florència i visita als canals. |
+| 12 | Venècia | Plaça de Sant Marc. |
+| 13 | Venècia | Illes de Murano i Burano. |
+| 14 | Venècia | Última visita i tornada a Barcelona. |
 
 
 ### 5. Prestacions de Google Calendar
