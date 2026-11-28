@@ -278,7 +278,10 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 
 ### Fase 3: El viatge
 
-![Ruta a Google Maps](captures/f3-maps.png)
+
+
+<img width="1917" height="1197" alt="f2-imap" src="https://github.com/user-attachments/assets/f5b71c7f-10c1-48a9-9f47-0fd51039b56c" />
+
 
 <img width="1917" height="1197" alt="f3-sheets" src="https://github.com/user-attachments/assets/e19ab77c-3f84-4674-a692-b0c173b74fc0" />
 
