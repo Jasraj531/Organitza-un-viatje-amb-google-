@@ -279,7 +279,14 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 ### Fase 3: El viatge
 
 ![Ruta a Google Maps](captures/f3-maps.png)
-![Pressupost](captures/f3-sheets.png)
+
+<img width="1917" height="1197" alt="f3-sheets" src="https://github.com/user-attachments/assets/e19ab77c-3f84-4674-a692-b0c173b74fc0" />
+
+
+<img width="1917" height="1197" alt="f4-permisos-full" src="https://github.com/user-attachments/assets/62732fe3-b854-4332-87f4-59b760dda41e" />
+
+
+
 ![Calendari](captures/f3-calendari.png)
 
 ### Fase 4: Permisos i proves
