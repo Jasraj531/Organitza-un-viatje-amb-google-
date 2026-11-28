@@ -290,7 +290,8 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 
 
 
-![Calendari](captures/f3-calendari.png)
+<img width="1917" height="1197" alt="f3-calendari-creat" src="https://github.com/user-attachments/assets/e80c735c-a4df-4db4-9361-b8396bc8d0a5" />
+
 
 ### Fase 4: Permisos i proves
 
