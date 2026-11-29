@@ -286,6 +286,7 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 
 <img width="1917" height="1197" alt="f4-permisos-full" src="https://github.com/user-attachments/assets/62732fe3-b854-4332-87f4-59b760dda41e" />
 
+<img width="1917" height="1197" alt="f3-maps" src="https://github.com/user-attachments/assets/3d1f8a83-d780-410e-a2b1-6d05e7a0d81d" />
 
 
 <img width="1917" height="1197" alt="f3-calendari-creat" src="https://github.com/user-attachments/assets/e80c735c-a4df-4db4-9361-b8396bc8d0a5" />
