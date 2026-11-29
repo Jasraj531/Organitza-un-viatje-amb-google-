@@ -129,7 +129,7 @@ El viatge dura set dies i inclou les ciutats de Roma, Florència i Venècia, amb
 | 6 | Venècia | Trasllat en tren des de Florència i visita als canals. |
 | 7 | Venècia | Última visita i tornada a Barcelona. |
 
-**Enllaç de Google Maps:** [Obrir la ruta]https://maps.app.goo.gl/H3MBcSXpcKvy67keA)
+**Enllaç de Google Maps:** [Obrir la ruta](https://maps.app.goo.gl/H3MBcSXpcKvy67keA)
 
 ### 2. Pressupost amb Google Sheets
 
