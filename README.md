@@ -284,8 +284,6 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 <img width="1917" height="1197" alt="f3-sheets" src="https://github.com/user-attachments/assets/e19ab77c-3f84-4674-a692-b0c173b74fc0" />
 
 
-<img width="1917" height="1197" alt="f4-permisos-full" src="https://github.com/user-attachments/assets/62732fe3-b854-4332-87f4-59b760dda41e" />
-
 <img width="1917" height="1197" alt="f3-maps" src="https://github.com/user-attachments/assets/3d1f8a83-d780-410e-a2b1-6d05e7a0d81d" />
 
 
@@ -293,9 +291,13 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 
 
 ### Fase 4: Permisos i proves
+<img width="1917" height="1197" alt="f4-permisos-full" src="https://github.com/user-attachments/assets/62732fe3-b854-4332-87f4-59b760dda41e" />
 
-![Permisos](captures/f4-permisos.png)
-![Verificació en dues passes](captures/f4-2fa.png)
+<img width="1917" height="1197" alt="f4-permisos" src="https://github.com/user-attachments/assets/02b8b88d-3bf9-47e3-9a84-9fc6ad956507" />
+
+<img width="1917" height="1197" alt="f4-2fa" src="https://github.com/user-attachments/assets/62af0ba9-5968-4b72-a2cb-7e5fdbc27b95" />
+
+
 
 ---
 
