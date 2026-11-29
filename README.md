@@ -176,26 +176,19 @@ El full de càlcul està compartit amb el professorat amb el permís de visualit
 Nom del calendari: `CALENDARI_JASRAJ_SINGH`
 
 Data d'inici: 09/05/2027  
-Data de finalització: 22/05/2027
+Data de finalització: 15/05/2027
 
-El viatge dura catorze dies (del 9 al 22 de maig del 2027) i inclou les ciutats de Roma, Florència i Venècia, amb anada i tornada a Barcelona.
+El viatge dura set dies (del 9 al 15 de maig del 2027) i inclou les ciutats de Roma, Florència i Venècia, amb anada i tornada a Barcelona.
 
-| Dia | Ciutat | Activitats |
-|---|---|---|
+| **Dia** | **Ciutat** | **Activitats** |
+|:---:|:---:|---|
 | 1 | Roma | Arribada des de Barcelona i visita al centre històric. |
 | 2 | Roma | Visita al Colosseu i al Fòrum Romà. |
 | 3 | Roma | Visita al Vaticà. |
-| 4 | Roma | Trastevere i Panteó. |
-| 5 | Roma | Fontana di Trevi i Plaça d'Espanya. |
-| 6 | Roma | Excursió a Tívoli. |
-| 7 | Florència | Trasllat des de Roma i visita al centre històric. |
-| 8 | Florència | Galeria dels Uffizi. |
-| 9 | Florència | Duomo i Ponte Vecchio. |
-| 10 | Florència | Excursió a Pisa. |
-| 11 | Venècia | Trasllat des de Florència i visita als canals. |
-| 12 | Venècia | Plaça de Sant Marc. |
-| 13 | Venècia | Illes de Murano i Burano. |
-| 14 | Venècia | Última visita i tornada a Barcelona. |
+| 4 | Florència | Trasllat en tren des de Roma i visita al centre històric. |
+| 5 | Florència | Visita a museus i monuments. |
+| 6 | Venècia | Trasllat en tren des de Florència i visita als canals. |
+| 7 | Venècia | Última visita i tornada a Barcelona. |
 
 
 ### 5. Prestacions de Google Calendar
