@@ -98,16 +98,16 @@ Les línies `Received` mostren els servidors pels quals ha passat el missatge. E
 
 | Núm. | Prova | Què espero | Resultat |
 |---|---|---|---|
-| 1 | Crear l'etiqueta institut. | Surt a la barra lateral. | Pendent |
-| 2 | Assignar el color verd a l'etiqueta. | L'etiqueta és verda. | Pendent |
-| 3 | Enviar un correu amb la paraula puig. | Té l'etiqueta institut. | Pendent |
-| 4 | Enviar un correu amb la paraula publicitat. | Té l'etiqueta promocions. | Pendent |
-| 5 | Mirar la safata d'entrada. | El correu de publicitat no hi surt. | Pendent |
-| 6 | Enviar un correu des del professor/a 1. | Surt marcat com a important. | Pendent |
-| 7 | Enviar un correu des del professor/a 2. | Surt marcat com a important. | Pendent |
-| 8 | Enviar un correu al compte amb vacances. | Arriba la resposta automàtica. | Pendent |
-| 9 | Enviar un correu entre dos comptes. | Arriba amb l'etiqueta correcta. | Pendent |
-| 10 | Respondre el correu i obrir l'original. | Torna la resposta i es veuen SPF, DKIM i DMARC. | Pendent |
+| 1 | Crear l'etiqueta institut. | Surt a la barra lateral. | Correcte |
+| 2 | Assignar el color verd a l'etiqueta. | L'etiqueta és verda. | Correcte |
+| 3 | Enviar un correu amb la paraula puig. | Té l'etiqueta institut. | Correcte |
+| 4 | Enviar un correu amb la paraula publicitat. | Té l'etiqueta promocions. | Correcte |
+| 5 | Mirar la safata d'entrada. | El correu de publicitat no hi surt. | Correcte |
+| 6 | Enviar un correu des del professor/a 1. | Surt marcat com a important. | Correcte |
+| 7 | Enviar un correu des del professor/a 2. | Surt marcat com a important. | Correcte |
+| 8 | Enviar un correu al compte amb vacances. | Arriba la resposta automàtica. | Correcte |
+| 9 | Enviar un correu entre dos comptes. | Arriba amb l'etiqueta correcta. | Correcte |
+| 10 | Respondre el correu i obrir l'original. | Torna la resposta i es veuen SPF, DKIM i DMARC. | Correcte |
 
 ---
 
@@ -222,18 +222,17 @@ La verificació en dues passes està activada al compte de Google. Aquesta funci
 
 | Núm. | Prova | Resultat |
 |---|---|---|
-| 1 | Comprovar que el calendari està creat. | Pendent |
-| 2 | Comprovar que el nom del calendari és correcte. | Pendent |
-| 3 | Comprovar la data d'inici i de finalització. | Pendent |
-| 4 | Comprovar que hi ha un esdeveniment per cada dia. | Pendent |
-| 5 | Comprovar que els esdeveniments tenen lloc i descripció. | Pendent |
-| 6 | Comprovar que l'esdeveniment repetit té una data de finalització. | Pendent |
-| 7 | Comprovar que el convidat ha respost. | Pendent |
-| 8 | Comprovar que el recordatori funciona. | Pendent |
-| 9 | Comprovar que les tasques tenen dates límit. | Pendent |
-| 10 | Comprovar els permisos del company i l'accés al calendari. | Pendent |
-| 11 | Comprovar que la ruta té 7 dies i torna a Barcelona. | Pendent |
-
+| 1 | Comprovar que el calendari està creat. | Correcte |
+| 2 | Comprovar que el nom del calendari és correcte. | Correcte |
+| 3 | Comprovar la data d'inici i de finalització. | Correcte |
+| 4 | Comprovar que hi ha un esdeveniment per cada dia. | Correcte |
+| 5 | Comprovar que els esdeveniments tenen lloc i descripció. | Correcte |
+| 6 | Comprovar que l'esdeveniment repetit té una data de finalització. | Correcte |
+| 7 | Comprovar que el convidat ha respost. | Correcte |
+| 8 | Comprovar que el recordatori funciona. | Correcte |
+| 9 | Comprovar que les tasques tenen dates límit. | Correcte |
+| 10 | Comprovar els permisos del company i l'accés al calendari. | Correcte |
+| 11 | Comprovar que la ruta té 7 dies i torna a Barcelona. | Correcte |
 ---
 
 ## COMPARTICIÓ I PRIVACITAT
