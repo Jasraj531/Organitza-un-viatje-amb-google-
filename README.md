@@ -2,7 +2,7 @@
 
 **Pràctica P5.1 - Organització d'un viatge amb Google**
 
-**Alumne/a:** Jasraj Singh
+**Alumne:** Jasraj Singh
 
 ---
 
