@@ -297,6 +297,8 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 
 <img width="1917" height="1197" alt="f4-2fa" src="https://github.com/user-attachments/assets/62af0ba9-5968-4b72-a2cb-7e5fdbc27b95" />
 
+<img width="1916" height="1193" alt="image" src="https://github.com/user-attachments/assets/efe0e4b8-2748-417b-9b99-eb8d0136e918" />
+
 
 
 ---
