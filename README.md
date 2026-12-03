@@ -303,6 +303,7 @@ Totes les captures mostren l'escriptori complet, sense retallar.
 
 <img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/f2f312bc-4c6c-4d6e-a304-63fdfd81e20d" />
 
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/ca96cacb-86db-455b-a112-2852d1d86ff6" />
 
 ---
 
